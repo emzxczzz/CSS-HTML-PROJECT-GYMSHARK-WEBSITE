@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar"></div>
+
+<nav class="navbar">
+    <h2 class="logo">GYMSHARK</h2>
+    <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html" class="logout-btn">Logout</a></li>
+    </ul>
+</nav>
+
+<section class="products-container">
+    <h1 class="products-title">ORDER DETAILS</h1>
+
+    <div class="login-box" style="max-width:600px; margin:auto;">
+
+        <form action="success.html">
+
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Contact Number" required>
+        <input type="text" placeholder="Complete Address" required>
+
+        <select name="product" required
+        oninvalid="this.setCustomValidity('Please select a product before confirming your order.')"
+        oninput="this.setCustomValidity('')">
+
+    <option value="" disabled selected>Select Product</option>
+
+    <option value="Gym Bag">GYM BAG - ₱550</option>
+    <option value="Arm Blaster">ARM BLASTER - ₱600</option>
+    <option value="Protein Shaker">PROTEIN SHAKER - ₱149</option>
+    <option value="Shoes">SHOES - ₱2499</option>
+    <option value="Slides">SLIDES - ₱299</option>
+    <option value="Socks">SOCKS - ₱99</option>
+    <option value="Wrist Support">WRIST SUPPORT - ₱169</option>
+    <option value="Water Bottle">WATER BOTTLE - ₱199</option>
+
+</select>
+
+        <input type="number" name="quantity" min="1" placeholder="Quantity" required>
+
+        <div class="payment-method">
+    <p class="payment-title">Payment Method</p>
+
+    <label class="radio-option">
+        <input type="radio" name="payment" value="GCash" required> GCash
+    </label>
+
+    <label class="radio-option">
+        <input type="radio" name="payment" value="Cash"> Cash
+    </label>
+
+    <label class="radio-option">
+        <input type="radio" name="payment" value="Card"> Card
+    </label>
+</div>
+
+        <div class="order-buttons">
+            <button type="submit" class="confirm-btn">Confirm Order</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>GYMSHARK</h3>
+    <p>Your Essential for Fitness!</p>
+    <p>📞 +63 956 167 0948 | ✉ gymshark.ph</p>
+    <p>© 2026 Gymshark. All Rights Reserved.</p>
+    <p>Manzano, Jeammy - Manzano, Rhodge.</p>
+    <p>GYMSHARK INSPIRED.</p>
+</footer>
+
+</body>
+</html>
